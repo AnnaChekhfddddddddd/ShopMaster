@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>ShopMaster - Зворотній зв'язок</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Шапка */
+        header {
+            display: flex;
+            align-items: center;
+            padding: 10px 20px;
+            background-color: #f5f5f5;
+        }
+        header img {
+            margin-right: 20px;
+            width: 100px;
+        }
+
+        /* Верхнє меню */
+        .top-menu {
+            display: flex;
+            justify-content: space-around;
+            background-color: #eee;
+            padding: 10px 0;
+        }
+        .top-menu a {
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+            padding: 10px 15px;
+            background-color: #ddd;
+            border-radius: 5px;
+        }
+
+        /* Основна частина */
+        main {
+            max-width: 700px;
+            margin: 20px auto;
+            padding: 10px 20px;
+        }
+
+        form {
+            border: 1px solid #ccc;
+            padding: 15px;
+            background-color: #fafafa;
+        }
+
+        fieldset {
+            border: 1px solid #999;
+            margin-bottom: 15px;
+            padding: 10px;
+        }
+
+        legend {
+            font-weight: bold;
+        }
+
+        label {
+            display: block;
+            margin-top: 8px;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="number"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 5px;
+            box-sizing: border-box;
+            margin-top: 3px;
+        }
+
+        textarea {
+            max-width: 100%;
+            max-height: 150px;
+            height: 120px;
+        }
+
+        .buttons input {
+          padding: 8px 12px;
+          margin-right: 10px;
+       
+        }
+
+        .buttons {
+           margin-top: 15px;
+
+        }
+
+        .consent {
+            margin-top: 10px;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 8px 12px;
+            background-color: #ddd;
+            border-radius: 5px;
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+        }
+
+        /* Підвал */
+        footer {
+            font-size: 0.8em;
+            background-color: #f5f5f5;
+            padding: 8px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 1px solid #ccc;
+            gap: 20px;
+            box-sizing: border-box;
+        }
+
+        .footer-info {
+            text-align: left;
+            max-width: 70%;
+        }
+
+        .footer-buttons {
+            display: flex;
+            flex-shrink: 0;
+        }
+
+        .footer-buttons a {
+            padding: 8px 12px;
+            background-color: #ddd;
+            border-radius: 5px;
+            margin-left: 10px;
+            text-decoration: none;
+            color: #333;
+            white-space: nowrap;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Шапка -->
+    <header>
+        <img src="1.png" alt="Логотип магазину">
+        <h1>Інтернет-магазин "ShopMaster"</h1>
+    </header>
+
+    <!-- Верхнє меню (БЕЗ кнопки Зворотній зв'язок) -->
+    <div class="top-menu">
+        <a href="#">Перейти у власний кабінет</a>
+        <a href="catalog.html">Каталог</a>
+        <a href="reviews.html">Відгуки про товар</a>
+    </div>
+
+    <!-- Основна частина -->
+    <main>
+        <h2>Форма зворотнього зв'язку</h2>
+
+        <form action="#" method="post">
+            <!-- Поля 1–4 -->
+            <fieldset>
+                <legend>Персональна інформація</legend>
+
+                <label for="fio">Прізвище та ім'я:</label>
+                <input type="text" id="fio" name="fio" required>
+
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="age">Вік:</label>
+                <input type="number" id="age" name="age" min="10" max="120" required>
+
+                <label for="education">Освіта:</label>
+                <select id="education" name="education" required>
+                    <option value="">Оберіть освіту</option>
+                    <option value="full">повна</option>
+                    <option value="partial">неповна</option>
+                    <option value="higher">вища</option>
+                    <option value="professional">професійна</option>
+                </select>
+            </fieldset>
+
+            <!-- 5. Мета -->
+            <label for="purpose">Мета зворотнього зв’язку:</label>
+            <select id="purpose" name="purpose" required>
+                <option value="">Оберіть мету</option>
+                <option value="cooperation">співпраця</option>
+                <option value="rights">скарга на порушення права власності</option>
+                <option value="offer">пропозиція</option>
+                <option value="bug">наявність помилки</option>
+            </select>
+
+            <!-- 6. Деталі -->
+            <label for="details">Детально:</label>
+            <textarea id="details" name="details" maxlength="500" placeholder="Опишіть деталі (до 500 символів)"></textarea>
+
+            <!-- 8. Згода -->
+            <div class="consent">
+                <label>
+                    <input type="checkbox" name="consent" required>
+                    Погоджуюсь на обробку моїх персональних даних
+                </label>
+            </div>
+
+            <!-- 7. Кнопки -->
+            <div class="buttons">
+                <input type="submit" value="Відправити">
+                <input type="reset" value="Очистити">
+            </div>
+        </form>
+
+        <!-- Повернення на головну -->
+        <a class="back-link" href="index.html">Повернутись на головну</a>
+    </main>
+
+    <!-- Підвал -->
+    <footer>
+        <div class="footer-info">
+            <p>Адреса: м. Київ, вул. Примерна, 10</p>
+            <p>Телефони: +380 44 123 45 67</p>
+            <p>
+                <a href="https://web.telegram.org" target="_blank">Telegram</a> |
+                <a href="https://www.instagram.com/" target="_blank">Instagram</a>
+            </p>
+            <p>&copy; 2025 Інтернет-магазин "ShopMaster"</p>
+        </div>
+
+        <div class="footer-buttons">
+            <a href="#">Зареєструватись</a>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>ShopMaster - Головна</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Шапка */
+        header {
+            display: flex;
+            align-items: center;
+            padding: 10px 20px;
+            background-color: #f5f5f5;
+        }
+        header img {
+            margin-right: 20px;
+            width: 100px;
+        }
+
+        /* Верхнє меню */
+        nav.top-menu {
+            display: flex;
+            justify-content: space-around;
+            background-color: #eee;
+            padding: 10px 0;
+        }
+        nav.top-menu a {
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+            padding: 10px 15px;
+            background-color: #ddd;
+            border-radius: 5px;
+        }
+
+        /* Внутрішні посилання */
+        .internal-links {
+            max-width: 1000px;
+            margin: 10px auto 0 auto;
+            padding: 0 20px;
+        }
+        .internal-links a {
+            margin-right: 15px;
+            font-size: 0.9em;
+            color: #333;
+            text-decoration: underline;
+        }
+
+        /* Основний блок */
+        main {
+            display: flex;
+            max-width: 1000px;
+            margin: 20px auto;
+            padding: 10px 20px;
+        }
+        .left-block {
+            flex: 2;
+            margin-right: 20px;
+        }
+
+        /* Таблиця */
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            text-align: center;
+            margin-top: 20px;
+        }
+        table, th, td {
+            border: 1px solid #333;
+            padding: 5px;
+        }
+        tfoot {
+            font-weight: bold;
+        }
+
+        ol {
+            list-style-type: lower-roman;
+            padding-left: 20px;
+        }
+
+        /* ASIDE */
+        .info-aside {
+            margin-top: 15px;
+            padding: 10px;
+            border: 1px solid #ccc;
+            background-color: #fafafa;
+            font-size: 0.9em;
+        }
+
+        /* Підвал */
+        footer {
+            font-size: 0.8em;
+            background-color: #f5f5f5;
+            padding: 8px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start; /* ❗ вирівнюємо ВСЕ по верху */
+            border-top: 1px solid #ccc;
+            box-sizing: border-box;
+        }
+
+        .footer-info {
+            text-align: left;
+            max-width: 50%;
+        }
+
+        /* Графік роботи */
+        .footer-schedule {
+            font-size: 1.2em;
+            text-align: left;
+            flex-shrink: 0;
+            margin: 0 20px;
+        }
+
+        .footer-schedule p {
+            margin: 2px 0;
+        }
+
+        /* Кнопки */
+        .footer-buttons {
+            display: flex;
+            flex-shrink: 0;
+            margin-top: 50px;
+        }
+        .footer-buttons a {
+            padding: 8px 12px;
+            background-color: #ddd;
+            color: #333;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-left: 10px;
+            white-space: nowrap;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Шапка -->
+    <header>
+        <img src="1.png" alt="Логотип магазину">
+        <h1>Інтернет-магазин "ShopMaster"</h1>
+    </header>
+
+    <!-- Верхнє меню -->
+    <nav class="top-menu">
+        <a href="#">Перейти у власний кабінет</a>
+        <a href="catalog.html">Каталог</a>
+        <a href="reviews.html">Відгуки про товар</a>
+    </nav>
+
+    <!-- Внутрішні посилання по сторінці -->
+    <div class="internal-links">
+        <a href="#goal-anchor">Перейти до мети магазину</a>
+        <a href="#products">Перейти до таблиці товарів</a>
+    </div>
+
+    <!-- Основна частина -->
+    <main>
+        <div class="left-block">
+
+            <!-- Мета магазину -->
+            <a id="goal-anchor"></a>
+            <article>
+                <h2>Мета створення магазину</h2>
+                <p>Мета нашого інтернет-магазину – забезпечити зручну покупку товарів онлайн.</p>
+                <ol>
+                    <li>Пропонувати широкий асортимент товарів.</li>
+                    <li>Забезпечити зручну навігацію та пошук.</li>
+                    <li>Гарантувати безпечні платежі та доставку.</li>
+                </ol>
+            </article>
+
+            <!-- Таблиця -->
+            <section id="products">
+                <h2>Список товарів</h2>
+                <table>
+                    <caption>Товари за категоріями</caption>
+                    <thead>
+                        <tr>
+                            <th>Категорія</th>
+                            <th>Назва</th>
+                            <th>Ціна</th>
+                            <th>Наявність</th>
+                            <th>Популярність</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td rowspan="2">Електроніка</td>
+                            <td>Смартфон</td>
+                            <td>10000 грн</td>
+                            <td>Є</td>
+                            <td rowspan="2">Висока</td>
+                        </tr>
+                        <tr>
+                            <td>Ноутбук</td>
+                            <td>25000 грн</td>
+                            <td>Є</td>
+                        </tr>
+
+                        <tr>
+                            <td>Одяг</td>
+                            <td>Футболка</td>
+                            <td>500 грн</td>
+                            <td>Немає</td>
+                            <td>Середня</td>
+                        </tr>
+
+                        <tr>
+                            <td rowspan="2">Меблі</td>
+                            <td>Стіл</td>
+                            <td>8000 грн</td>
+                            <td>Немає</td>
+                            <td>Середня</td>
+                        </tr>
+                        <tr>
+                            <td>Шафа</td>
+                            <td>12000 грн</td>
+                            <td>Є</td>
+                            <td>Висока</td>
+                        </tr>
+
+                        <tr>
+                            <td>Аксесуари</td>
+                            <td>Навушники</td>
+                            <td>200 грн</td>
+                            <td>Є</td>
+                            <td>Середня</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="5">Всі ціни вказані в гривнях</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </section>
+
+            <!-- Стилізоване речення -->
+            <p>
+                <span>Лише зараз:</span>
+                <b>Знижка 10%</b> на <i>ноутбуки Lenovo Legion</i> та
+                <em>навушники AirPods</em> при <u>замовленні онлайн</u>.
+            </p>
+
+            <!-- Aside -->
+            <aside class="info-aside">
+                <h3>Корисна інформація</h3>
+                <p>Безкоштовна доставка від 2000 грн.</p>
+                <p>Повернення товару — протягом 14 днів.</p>
+            </aside>
+
+        </div>
+    </main>
+
+    <!-- Підвал -->
+    <footer>
+
+        <!-- Ліва частина -->
+
+        <div class="footer-info">
+            <p><b>Адреса:</b> м. Київ, вул. Примерна, 10</p>
+            <p><b>Телефони:</b> +380 44 123 45 67, +380 50 765 43 21</p>
+            <p>
+                <a href="https://web.telegram.org" target="_blank">Telegram</a> |
+                <a href="https://www.instagram.com/" target="_blank">Instagram</a>
+            </p>
+            <p>&copy; 2025 Інтернет-магазин "ShopMaster"</p>
+        </div>
+
+        <!-- Графік роботи — тепер рівно по висоті з адресою -->
+        <div class="footer-schedule">
+            <p><b>Графік роботи:</b></p>
+            <p>Пн–Пт: 9:00 – 18:00</p>
+            <p>Сб: 10:00 – 16:00</p>
+            <p>Нд: вихідний</p>
+        </div>
+
+        <!-- Кнопки -->
+        <div class="footer-buttons">
+            <a href="res.html">Зворотній зв’язок</a>
+            <a href="#">Зареєструватись</a>
+        </div>
+
+    </footer>
+
+</body>
+</html>

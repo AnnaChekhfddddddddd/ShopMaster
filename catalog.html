@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>ShopMaster - Каталог</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Шапка */
+        header {
+            display: flex;
+            align-items: center;
+            padding: 10px 20px;
+            background-color: #f5f5f5;
+        }
+        header img {
+            margin-right: 20px;
+            width: 100px;
+        }
+
+        /* Верхнє меню */
+        .top-menu {
+            display: flex;
+            justify-content: space-around;
+            background-color: #eee;
+            padding: 10px 0;
+        }
+        .top-menu a {
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+            padding: 10px 15px;
+            background-color: #ddd;
+            border-radius: 5px;
+        }
+
+        /* Основна частина */
+        main {
+            max-width: 900px;
+            margin: 20px auto;
+            padding: 10px 20px;
+        }
+
+        .product {
+            border: 1px solid #ccc;
+            padding: 15px;
+            margin-bottom: 20px;
+            background-color: #fafafa;
+        }
+
+        .product img {
+            width: 200px;
+            height: 200px;
+            object-fit: cover;
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        .product-details ul {
+            margin: 5px 0 5px 18px;
+            padding: 0;
+        }
+
+        .product-details a {
+            display: inline-block;
+            margin-top: 5px;
+            font-size: 0.9em;
+        }
+
+        .back-button {
+            display: inline-block;
+            padding: 10px 15px;
+            background-color: #ddd;
+            border-radius: 5px;
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        /* ПІДВАЛ */
+        footer {
+            font-size: 0.8em;
+            background-color: #f5f5f5;
+            padding: 8px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;        /* вирівняли по вертикалі */
+            border-top: 1px solid #ccc;
+            gap: 20px;                  /* проміжок між текстом і кнопками */
+            box-sizing: border-box;
+        }
+
+        .footer-info {
+            text-align: left;
+            max-width: 70%;             /* щоб текст не забирав весь ряд */
+        }
+
+        .footer-buttons {
+            display: flex;
+            flex-shrink: 0;             /* щоб кнопки не стискались і не падали вниз */
+        }
+
+        .footer-buttons a {
+            padding: 8px 12px;
+            background-color: #ddd;
+            border-radius: 5px;
+            margin-left: 10px;
+            text-decoration: none;
+            color: #333;
+            white-space: nowrap;        /* щоб текст кнопок не переносився */
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <img src="1.png" alt="Логотип магазину">
+        <h1>Інтернет-магазин "ShopMaster"</h1>
+    </header>
+
+    <div class="top-menu">
+        <a href="#">Перейти у власний кабінет</a>
+        <a href="reviews.html">Відгуки про товар</a>
+    </div>
+
+    <main>
+        <h2>Каталог товарів</h2>
+
+        <!-- Lenovo Legion Pro 5i -->
+        <div class="product">
+            <img src="5.png" alt="Lenovo Legion Pro 5i">
+            <div class="product-details">
+                <h3>Lenovo Legion Pro 5i 16IAX10H</h3>
+                <p><b>Категорія:</b> Ноутбуки</p>
+                <p><b>Країна походження:</b> Канада </p>
+                <ul>
+                    <li>Процесор Intel Core i7</li>
+                    <li>16GB RAM</li>
+                    <li>SSD 1TB</li>
+                    <li>Екран 16" 165Гц</li>
+                    <li>RTX 4070</li>
+                </ul>
+                <a href="https://www.youtube.com/watch?v=DB_spSDfVmM" target="_blank">Відеоогляд</a>
+            </div>
+        </div>
+
+        <!-- MARSHALL KILBURN III -->
+        <div class="product">
+            <img src="4.png" alt="Marshall Kilburn III">
+            <div class="product-details">
+                <h3>Marshall Kilburn III</h3>
+                <p><b>Категорія:</b> Портативні колонки</p>
+                <p><b>Країна походження:</b> США </p>
+                <ul>
+                    <li>Потужність 36W</li>
+                    <li>Bluetooth 5.0</li>
+                    <li>20 год автономності</li>
+                    <li>Фірмовий звук Marshall</li>
+                    <li>Вологозахист IPX2</li>
+                </ul>
+                <a href="https://www.youtube.com/watch?v=GAkmwSDhNsA" target="_blank">Відеоогляд</a>
+            </div>
+        </div>
+
+        <!-- Neo QLED 4K -->
+        <div class="product">
+            <img src="2.png" alt="Neo QLED 4K">
+            <div class="product-details">
+                <h3>Огляд QN70F Neo QLED 4K</h3>
+                <p><b>Категорія:</b> Телевізори</p>
+                <p><b>Країна походження:</b> Китай </p>
+                <ul>
+                    <li>70" 4K UHD</li>
+                    <li>Quantum Matrix Technology</li>
+                    <li>HDR10+</li>
+                    <li>120 Гц</li>
+                    <li>Smart TV</li>
+                </ul>
+                <a href="https://www.youtube.com/watch?v=zWIsnYhH-Lc" target="_blank">Відеоогляд</a>
+            </div>
+        </div>
+
+        <!-- AirPods 4 -->
+        <div class="product">
+            <img src="3.png" alt="AirPods 4">
+            <div class="product-details">
+                <h3>AirPods 4</h3>
+                <p><b>Категорія:</b> Навушники</p>
+                <p><b>Країна походження:</b> США </p>
+                <ul>
+                    <li>Bluetooth 5.3</li>
+                    <li>Покращене ANC</li>
+                    <li>Spatial Audio</li>
+                    <li>6 год роботи</li>
+                    <li>Мікрофон нового покоління</li>
+                </ul>
+                <a href="https://www.youtube.com/watch?v=87d0hg8Wo3I" target="_blank">Відеоогляд</a>
+            </div>
+        </div>
+
+      <a class="back-button" href="index.html">Повернутись на головну</a>
+
+
+    </main>
+
+    <footer>
+        <div class="footer-info">
+            <p>Адреса: м. Київ, вул. Примерна, 10</p>
+            <p>Телефони: +380 44 123 45 67</p>
+            <p>
+                <a href="https://web.telegram.org" target="_blank">Telegram</a> |
+                <a href="https://www.instagram.com/" target="_blank">Instagram</a>
+            </p>
+            <p>&copy; 2025 Інтернет-магазин "ShopMaster"</p>
+        </div>
+
+        <div class="footer-buttons">
+            <a href="res.html">Зворотній зв’язок</a>
+            <a href="#">Зареєструватись</a>
+        </div>
+    </footer>
+
+</body>
+</html>
